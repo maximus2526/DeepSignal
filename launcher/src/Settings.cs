@@ -34,7 +34,7 @@ namespace DeepSignalLauncher
 
     internal static class App
     {
-        public const string Version = "1.0.0";
+        public const string Version = "1.0.1";
         public const string UserAgent = "DeepSignal-Launcher";
         public static readonly string ExePath = Assembly.GetExecutingAssembly().Location;
         public static readonly string ExeFolder = Path.GetDirectoryName(ExePath);
